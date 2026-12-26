@@ -1,24 +1,36 @@
-<h1 align="center">Hi  <img alt="wave" src="https://github.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/blob/master/Emojis/Hand%20gestures/Waving%20Hand.png" width=3.5%>, I'm R K Jyothish</h1>
-<h3 align="center">A passionate developer from India</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="R K Jyothish, Bengaluru. I like systems that stay up, and making things." width="100%">
+</picture>
 
-- 🌱 I’m currently Working on **MVC Architecture,HTML,CSS**
+[Portfolio](https://rkjyothish.is-a.dev) · [LinkedIn](https://linkedin.com/in/rkjyothish) · [Email](mailto:rkjyothish@gmail.com)
 
-- 📫 How to reach me **rkjyothish@gmail.com**
+## What I'm into
 
-- ⚡ Fun fact *****-->(There is none)<--*****
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/interests-dark.svg">
+  <img src="assets/interests-light.svg" alt="Cloud and DevOps, system design, algorithms and AI tools" width="100%">
+</picture>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rkjyothish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rkjyothish" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/jyothishrk" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="jyothishrk" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/jyothish_rk2021" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="rkjyothish" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/r_k_jyothish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="r_k_jyothish" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/jyothishrk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jyothishrk" height="30" width="40" /></a>
-</p>
+## What I've made
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.perl.org/" target="_blank" rel="noreferrer"> <img src="https://api.iconify.design/logos-perl.svg" alt="perl" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="Image encryption 2024, Advent of Code 2024, SynapseDigest 2025, Portfolio 2026, Perch 2026, SafeSpend 2026" width="100%">
+</picture>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jyothishrk&" alt="jyothishrk" /></p>
+<a href="https://github.com/JyothishRK/SafeSpend"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/safespend-dark.svg">
+  <img src="assets/safespend-light.svg" alt="SafeSpend: typing what you spent updates the amount that is safe to spend today" width="49%">
+</picture></a>
+<a href="https://github.com/JyothishRK/perch"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perch-dark.svg">
+  <img src="assets/perch-light.svg" alt="Perch: a phone on a stand showing a clock, a focus timer and now playing" width="49%">
+</picture></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jyothishrk&label=Profile%20views&color=0e75b6&style=flat" alt="jyothishrk" /> </p>
+- **[SafeSpend](https://github.com/JyothishRK/SafeSpend)**: a budget app that shows what you can safely spend today. You can log expenses by telling Claude, through its own MCP server. TypeScript, React, Express and PostgreSQL. [Open the app](https://safespend-1.onrender.com)
+- **[Perch](https://github.com/JyothishRK/perch)**: turns a spare Android phone into a desk display with a big clock, focus timers, now playing and a photo frame. Kotlin.
+- **[Portfolio](https://github.com/JyothishRK/Portfolio)**: my site, with a lot of scroll animation. Astro and GSAP.
+- **[SynapseDigest](https://github.com/JyothishRK/SynapseDigest)**: emails a daily digest of AI blog posts. Node.js.
+- **[Advent of Code 2024](https://github.com/JyothishRK/AdventOfCode)**: my solutions for the first 13 days. C++.
+- **[Dual-key image encryption](https://github.com/JyothishRK/Dual-Key-Image-Encryption)**: scrambles an image like a Rubik's cube, then encrypts it with AES. Python.
